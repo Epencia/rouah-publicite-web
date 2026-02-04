@@ -1,0 +1,40 @@
+docs : 
+   - https://docs.expo.dev/develop/development-builds/create-a-build/
+   - https://docs.expo.dev/deploy/build-project/
+
+syntaxe 1 : eas build --profile development --platform android
+syntaxe 2 : eas build --platform android
+syntaxe 3 : eas submit --platform android
+
+expo-adores-app@pc-api-7820696702163151184-218.iam.gserviceaccount.com
+
+
+
+Mettre sur expo pour voir partout
+eas build --platform all --profile development --message "Premiere publication"
+
+Mettre a our une branche
+eas update --branch development --message "Mise a jour Adores"
+
+
+// ANDROID
+eas build --platform android --profile development --message "Premiere publication"
+eas update --branch development --message "Premiere publication"
+
+
+// Build APK
+eas build -p android --profile preview
+
+
+
+// PRODUCTION ANDROID
+eas build --platform android --profile production --message "Adores Version 2"
+eas update --branch production --message "Adores Version 2"
+
+
+// Mettre a jour la politique de windows pour installer eas
+Appuyez sur Windows + X et sélectionnez Windows PowerShell (Admin) pour ouvrir PowerShell avec les privilèges d'administrateur.
+
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+
